@@ -70,6 +70,6 @@ const SOZLAMA = {
      To'ldirilsa: sahifa ochilishi (PageView) va buyurtma
      yuborilishi (Lead) avtomatik yoziladi — reklamani shu
      hodisaga qarab optimallashtirish mumkin bo'ladi. */
-  meta_piksel: ""
+  meta_piksel: "1895615254789480"
 
 };
