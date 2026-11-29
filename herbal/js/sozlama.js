@@ -22,7 +22,7 @@ const SOZLAMA = {
      HERBAL_TOLDIRISH.md faylining 4-bo'limida yozilgan.
      Bo'sh qoldirilsa, buyurtma mijozning o'zi orqali
      pastdagi Telegram hisobiga tayyor xabar bo'lib boradi. */
-  apps_script: "",
+  apps_script: "https://script.google.com/macros/s/AKfycbyWkt1qYmmYZNN60ilztJdDDyTB5Eay1tos9A8FxPjNRaQsNRHu-wCOP_WjrBizuYv5/exec",
 
   /* Telegram foydalanuvchi nomingiz, @ belgisiz.
      Buyurtmalar Apps Script sozlanmaguncha shu hisobga keladi. */
