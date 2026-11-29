@@ -1,0 +1,54 @@
+name: Saytni GitHub Pages'ga chiqarish
+
+# herbal/ yoki docs/ papkasidagi fayl o'zgarsa, sayt o'zi yangilanadi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'herbal/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  qurish:
+    name: Sayt papkasini yig'ish
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pages'ni sozlash
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Fayllarni joyiga qo'yish
+        run: |
+          mkdir -p _site
+          cp -r herbal/. _site/
+          touch _site/.nojekyll
+          echo "Yig'ildi:"
+          ls -la _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  joylash:
+    name: Internetga chiqarish
+    needs: qurish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.chiqarish.outputs.page_url }}
+    steps:
+      - id: chiqarish
+        uses: actions/deploy-pages@v4

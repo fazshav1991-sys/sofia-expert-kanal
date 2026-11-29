@@ -3,3 +3,8 @@ sozlamalar.json
 
 __pycache__/
 *.pyc
+
+# Ishchi fayllar — GitHub ga kerak emas
+.impeccable/
+rasm-asl/
+docs/

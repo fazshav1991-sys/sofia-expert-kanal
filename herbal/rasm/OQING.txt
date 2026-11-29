@@ -1,0 +1,35 @@
+HERBAL MED — rasmlar papkasi
+=============================
+
+LOGO (allaqachon qo'yilgan)
+---------------------------
+  logo.png        — asl logo, shaffof fon bilan. Yuqori panelda.
+  logo-oq.png     — qora fon uchun oq variant. Quyi panelda.
+  logo-doira.png  — doira ko'rinishidagi logo. Bosh ekranda, harakatlanib turadi.
+
+Logoni almashtirsangiz, fayl nomlari o'zgarmasin — shunda saytda
+hech narsani tahrirlash kerak bo'lmaydi.
+
+
+1) BOSH EKRANDAGI DOIRA
+-----------------------
+Hozir u yerda logo-doira.png turibdi: sekin tebranadi, atrofida
+ikkita yoy aylanadi.
+
+Boshqa surat qo'ymoqchi bo'lsangiz, uni kvadrat (yoki doira) qilib
+tayyorlang, logo-doira.png nomi bilan shu papkaga tashlang —
+o'zi almashadi. Tavsiya etilgan o'lcham: 800x800 piksel.
+
+
+2) MAHSULOT SURATLARI
+---------------------
+Har bir mahsulot uchun bitta surat.
+  Nomi:    ixtiyoriy, masalan choy-kechki.jpg, asal-togli.jpg
+  O'lcham: gorizontal, 4:3 nisbatda (masalan 1200x900), 300 KB dan kichik.
+
+Keyin js/mahsulotlar.js faylida o'sha mahsulotning rasm qatorini to'ldiring:
+
+  rasm: "rasm/choy-kechki.jpg"
+
+Bo'sh qolsa, kartada gradient fon va chizmali belgi ko'rinadi —
+sayt baribir chiroyli ishlaydi.
