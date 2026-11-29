@@ -113,6 +113,18 @@ Fayl: **`herbal/js/sozlama.js`**. Faqat tirnoqlar ichidagi matnni o'zgartiring.
 
 ## 4. Buyurtmalar Telegramga tushishi
 
+> ✅ **Bu allaqachon sozlangan va ishlayapti.** Buyurtmalar Telegram guruhiga
+> (`-5376891722`) avtomatik tushadi — siz ham, dastavchik ham ko'rib turadi.
+> Yangi odam qo'shish uchun uni shu guruhga qo'shsangiz kifoya, kodga tegish
+> shart emas.
+>
+> Skript: script.google.com → "Проект без названия" loyihasi.
+> Manzilni o'zgartirmoqchi bo'lsangiz, `CHAT_ID` qatorini tahrirlab,
+> **Начать развертывание → Управление развертываниями → qalam belgisi →
+> Версия: Новая версия → Начать развертывание** qiling.
+>
+> Pastdagi ko'rsatma dastlabki o'rnatish uchun qoldirilgan.
+
 **Hozir qanday ishlaydi:** mijoz formani to'ldirgach, uning Telegramida
 tayyor matn bilan siz bilan yozishuv ochiladi — mijoz "yuborish" ni bosadi.
 Bu ishlaydi, lekin buyurtma saqlanmaydi va mijoz tugmani bosmasligi mumkin.
@@ -141,6 +153,11 @@ Telegramingizga sinov buyurtmasi kelishi kerak.
 ---
 
 ## 5. Target reklama (Facebook / Instagram)
+
+> ✅ **Piksel ulangan:** HERBAL MED, ID `1895615254789480`.
+> Sayt PageView va Lead hodisalarini yozib boradi.
+> Reklama sozlaganda: Цель — Лиды, Место конверсии — Сайт,
+> Событие конверсии — **Lead**.
 
 Reklamadan kelgan mijozlarni hisoblash uchun sayt **Meta Pixel** ni qo'llab-quvvatlaydi.
 
@@ -240,18 +257,22 @@ Saytda **o'ylab topilgan dalil yo'q**: mijozlar sharhi, "oldin/keyin"
 suratlari, sertifikat nomlari, tajriba yillari ataylab yozilmagan.
 Ular haqiqiy bo'lgandagina qo'shiladi — ayting, joyini tayyorlab beraman.
 
-To'ldirilishi kerak:
+Hammasi tayyor:
 
-- [x] Logo (`rasm/logo.png` va `rasm/logo-oq.png`) — qo'yildi
-- [x] COUGH-N — tavsif, tarkib, hajm, surat, narx (65 000)
-- [x] COSTUS — tavsif, tarkib, xususiyatlar, surat, narx (55 000)
-- [x] Telefon raqam — +998 77 455 04 08
-- [x] Telegram kanal, buyurtma uchun @herbalmeduzb, Instagram
-- [ ] Ikkala mahsulotning qabul qilish me'yori (quti/yorliqdan)
-- [ ] Manzil va ish vaqti (hozir "manzil tasdiqlashda yuboriladi" deb turibdi)
-- [ ] Yetkazib berish narxi va muddatini tasdiqlash (hozir 25 000 so'm, 1–2 kun)
-- [ ] Apps Script havolasi
-- [ ] Meta Pixel ID (target reklama uchun)
+- [x] Logo (`rasm/logo.png`, `logo-oq.png`, `logo-doira.png`)
+- [x] COUGH-N — tavsif, tarkib, 100 ml, surat, narx 65 000
+- [x] COSTUS — tavsif, tarkib, xususiyatlar, 100 tabletka, surat, narx 55 000
+- [x] Telefon +998 77 455 04 08, Telegram kanal, Instagram
+- [x] Buyurtmalar Telegram guruhiga avtomatik tushadi (bot + Apps Script)
+- [x] Meta Pixel ulangan — ID 1895615254789480 (PageView + Lead)
+- [x] Sayt internetda: https://fazshav1991-sys.github.io/herbalmed/
+
+Ataylab qo'yilmagan:
+
+- Qabul qilish me'yori — quti ichidagi ko'rsatmada yozilgan, saytda takrorlanmaydi
+- Manzil — faqat yetkazib berish orqali ishlanadi, do'kon manzili ko'rsatilmaydi
+- Yetkazib berish narxi — saytda ko'rsatilmaydi, qo'ng'iroq paytida kelishiladi
+  (300 000 so'mdan ortiq buyurtmaga bepulligi yozilgan)
 
 ### Mahsulot kam bo'lsa nima bo'ladi
 
