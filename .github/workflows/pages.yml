@@ -1,6 +1,8 @@
-name: Saytni GitHub Pages'ga chiqarish
+name: Saytni yangilash (GitHub Pages)
 
-# herbal/ yoki docs/ papkasidagi fayl o'zgarsa, sayt o'zi yangilanadi.
+# herbal/ papkasidagi biror fayl o'zgarib, GitHub'ga yuborilsa,
+# sayt o'zi yangilanadi. Qo'lda ishga tushirish ham mumkin:
+# Actions > Saytni yangilash > Run workflow.
 on:
   push:
     branches: [main]
@@ -10,45 +12,36 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  qurish:
-    name: Sayt papkasini yig'ish
+  joylash:
+    name: gh-pages shoxchasiga joylash
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pages'ni sozlash
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - name: Fayllarni joyiga qo'yish
+      - name: Saytni gh-pages ga ko'chirish
         run: |
+          set -e
+          rm -rf _site
           mkdir -p _site
           cp -r herbal/. _site/
           touch _site/.nojekyll
-          echo "Yig'ildi:"
-          ls -la _site
 
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Sayt yangilandi: ${{ github.sha }}"
+          git push -f \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" \
+            gh-pages
 
-  joylash:
-    name: Internetga chiqarish
-    needs: qurish
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.chiqarish.outputs.page_url }}
-    steps:
-      - id: chiqarish
-        uses: actions/deploy-pages@v4
+      - name: Manzil
+        run: echo "Sayt: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/" >> $GITHUB_STEP_SUMMARY
