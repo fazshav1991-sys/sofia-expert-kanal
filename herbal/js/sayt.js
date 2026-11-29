@@ -35,8 +35,6 @@
     namuna:    { uz: "Namuna",              ru: "Образец" },
     bepul:     { uz: "bepul",               ru: "бесплатно" },
     yetkazish: { uz: "Yetkazib berish",     ru: "Доставка" },
-    yetkNomalum:{ uz: "yetkazib berish narxi qo'ng'iroq paytida aytiladi",
-                  ru: "стоимость доставки сообщим при звонке" },
     yuborish:  { uz: "Yuborilmoqda…",       ru: "Отправка…" },
     xato:      { uz: "Yuborilmadi. Iltimos, telefon orqali bog'laning.", ru: "Не отправлено. Пожалуйста, свяжитесь по телефону." },
     nusxa:     { uz: "Buyurtma matni Telegram oynasiga yozib qo'yildi — faqat yuborish tugmasini bosing.",
@@ -171,7 +169,6 @@
     if (n === null || n === undefined) {
       /* narx ko'rsatilmaydi */
       if (S.bepul_chegara) p.push(bepulShart());
-      p.push(T.yetkNomalum[til]);
     } else if (!n) {
       p.push(T.yetkazish[til] + " — " + T.bepul[til]);
     } else {
@@ -360,11 +357,10 @@
 
     jamiEl.textContent = pul(mahsulotJami + (yetk || 0));
     if (izohEl) {
-      var qator;
-      if (yetk === 0) qator = T.yetkazish[til] + " — " + T.bepul[til];
-      else if (yetk === null) qator = T.yetkNomalum[til];
-      else qator = T.yetkazish[til] + " " + pul(yetk);
-      izohEl.textContent = raqam(m.narx) + " × " + soni + " " + T.dona[til] + " · " + qator;
+      var qismlar = [raqam(m.narx) + " × " + soni + " " + T.dona[til]];
+      if (yetk === 0) qismlar.push(T.yetkazish[til] + " — " + T.bepul[til]);
+      else if (yetk) qismlar.push(T.yetkazish[til] + " " + pul(yetk));
+      izohEl.textContent = qismlar.join(" · ");
     }
   }
 

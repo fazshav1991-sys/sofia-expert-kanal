@@ -37,20 +37,20 @@ const MAHSULOTLAR = [
     nom: { uz: "COUGH-N", ru: "КОФ-Н" },
     latin: "Ferula assa-foetida · Piper longum",
     izoh: {
-      uz: "Sassiq kavrak yelimi, asal va uzun murch asosidagi suyuq eritma. Quti ustida ko'rsatilgan: yo'tal, tomoq og'riqlari, nafas yo'llari shamollashi.",
+      uz: "Kavrak yelimi, asal va uzun murch asosidagi suyuq eritma. Quti ustida ko'rsatilgan: yo'tal, tomoq og'riqlari, nafas yo'llari shamollashi.",
       ru: "Жидкий раствор на основе смолы ферулы, мёда и длинного перца. На упаковке указано: кашель, боль в горле, воспаление дыхательных путей."
     },
     hajm: { uz: "100 ml · shisha flakon", ru: "100 мл · стеклянный флакон" },
     narx: 65000,
     tarkib: {
       uz: [
-        "Sassiq kavrak yelimi (Ferula assa-foetida qatroni) — an'anaviy sharq tabobatida qo'llaniladigan o'simlik qatroni, o'ziga xos keskin hid va ta'mga ega",
+        "Kavrak yelimi (Ferula assa-foetida qatroni) — an'anaviy sharq tabobatida qo'llaniladigan o'simlik qatroni, o'ziga xos keskin hid va ta'mga ega",
         "Asal — tabiiy fermentlar va mikroelementlarga boy, keskin o'simlik ta'mini yumshatadi",
         "Uzun murch (Piper longum) — ayurveda va an'anaviy tibbiyotda qadrlanadigan ziravor mevasi",
         "Etil spirti va tozalangan suv — qatron va o'simlik moddalarini eritish hamda saqlash uchun asos"
       ],
       ru: [
-        "Смола ферулы вонючей (Ferula assa-foetida) — растительная смола, применяемая в традиционной восточной медицине, с характерным резким запахом и вкусом",
+        "Смола ферулы (Ferula assa-foetida) — растительная смола, применяемая в традиционной восточной медицине, с характерным резким запахом и вкусом",
         "Мёд — богат природными ферментами и микроэлементами, смягчает резкий вкус растительных компонентов",
         "Длинный перец (Piper longum) — плод пряного растения, ценимый в аюрведе и традиционной медицине",
         "Этиловый спирт и очищенная вода — основа для растворения смолы и растительных веществ и для хранения"
@@ -72,10 +72,10 @@ const MAHSULOTLAR = [
     nom: { uz: "COSTUS", ru: "КОСТУС" },
     latin: "Saussurea costus",
     izoh: {
-      uz: "Costus ildizi va tabiiy yantoq asali asosidagi kapsulalar. Qust al-Hindiy nomi bilan ham tanilgan. Kraxmal, bo'yoq va sintetik bog'lovchilar qo'shilmagan.",
-      ru: "Капсулы на основе корня костуса и натурального верблюжьеколючкового мёда. Известен также под названием «куст аль-хинди». Без крахмала, красителей и синтетических связующих."
+      uz: "Costus ildizi va tabiiy yantoq asali asosidagi tabletkalar. Qust al-Hindiy nomi bilan ham tanilgan. Kraxmal, bo'yoq va sintetik bog'lovchilar qo'shilmagan.",
+      ru: "Таблетки на основе корня костуса и натурального верблюжьеколючкового мёда. Известен также под названием «куст аль-хинди». Без крахмала, красителей и синтетических связующих."
     },
-    hajm: { uz: "100 kapsula · 500 mg", ru: "100 капсул · 500 мг" },
+    hajm: { uz: "100 tabletka · 500 mg", ru: "100 таблеток · 500 мг" },
     narx: 55000,
     tarkib: {
       uz: [
