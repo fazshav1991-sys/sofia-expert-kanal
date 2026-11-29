@@ -35,6 +35,8 @@
     namuna:    { uz: "Namuna",              ru: "Образец" },
     bepul:     { uz: "bepul",               ru: "бесплатно" },
     yetkazish: { uz: "Yetkazib berish",     ru: "Доставка" },
+    yetkNomalum:{ uz: "yetkazib berish narxi qo'ng'iroq paytida aytiladi",
+                  ru: "стоимость доставки сообщим при звонке" },
     yuborish:  { uz: "Yuborilmoqda…",       ru: "Отправка…" },
     xato:      { uz: "Yuborilmadi. Iltimos, telefon orqali bog'laning.", ru: "Не отправлено. Пожалуйста, свяжитесь по телефону." },
     nusxa:     { uz: "Buyurtma matni Telegram oynasiga yozib qo'yildi — faqat yuborish tugmasini bosing.",
@@ -156,17 +158,25 @@
      ============================================================ */
   function telRaqam() { return String(S.telefon || "").replace(/[^\d+]/g, ""); }
 
+  function bepulShart() {
+    return til === "ru"
+      ? "бесплатная доставка при заказе от " + pul(S.bepul_chegara)
+      : pul(S.bepul_chegara) + "dan ortiq buyurtmaga yetkazib berish bepul";
+  }
+
   function yetkazishMatni() {
+    var n = S.yetkazish_narxi;
     var p = [ikki(S.yetkazish)];
-    if (!S.yetkazish_narxi) {
+
+    if (n === null || n === undefined) {
+      /* narx ko'rsatilmaydi */
+      if (S.bepul_chegara) p.push(bepulShart());
+      p.push(T.yetkNomalum[til]);
+    } else if (!n) {
       p.push(T.yetkazish[til] + " — " + T.bepul[til]);
     } else {
-      p.push(T.yetkazish[til] + " — " + pul(S.yetkazish_narxi));
-      if (S.bepul_chegara) {
-        p.push(til === "ru"
-          ? "бесплатно при заказе от " + pul(S.bepul_chegara)
-          : pul(S.bepul_chegara) + "dan ortiq buyurtmaga bepul");
-      }
+      p.push(T.yetkazish[til] + " — " + pul(n));
+      if (S.bepul_chegara) p.push(bepulShart());
     }
     return p.join(" · ");
   }
@@ -343,13 +353,18 @@
     }
 
     var mahsulotJami = m.narx * soni;
-    var yetk = Number(S.yetkazish_narxi || 0);
+    var n = S.yetkazish_narxi;
+    /* null bo'lsa — yetkazish narxi noma'lum, summaga qo'shilmaydi */
+    var yetk = (n === null || n === undefined) ? null : Number(n || 0);
     if (S.bepul_chegara && mahsulotJami >= S.bepul_chegara) yetk = 0;
 
-    jamiEl.textContent = pul(mahsulotJami + yetk);
+    jamiEl.textContent = pul(mahsulotJami + (yetk || 0));
     if (izohEl) {
-      izohEl.textContent = raqam(m.narx) + " × " + soni + " " + T.dona[til] +
-        " · " + T.yetkazish[til] + " " + (yetk ? pul(yetk) : T.bepul[til]);
+      var qator;
+      if (yetk === 0) qator = T.yetkazish[til] + " — " + T.bepul[til];
+      else if (yetk === null) qator = T.yetkNomalum[til];
+      else qator = T.yetkazish[til] + " " + pul(yetk);
+      izohEl.textContent = raqam(m.narx) + " × " + soni + " " + T.dona[til] + " · " + qator;
     }
   }
 

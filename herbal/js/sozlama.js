@@ -54,8 +54,11 @@ const SOZLAMA = {
     ru: "По Ташкенту 1-2 дня, в регионы почтой 2-4 дня"
   },
 
-  /* Yetkazib berish narxi (so'm). 0 yozilsa "bepul" deb chiqadi. */
-  yetkazish_narxi: 25000,
+  /* Yetkazib berish narxi (so'm). Uch xil bo'lishi mumkin:
+       null   — narx saytda umuman ko'rsatilmaydi (qo'ng'iroqda aytiladi)
+       0      — "bepul" deb chiqadi
+       25000  — aniq narx ko'rsatiladi va summaga qo'shiladi */
+  yetkazish_narxi: null,
 
   /* Shu summadan ko'p buyurtmaga yetkazish bepul.
      0 yozilsa bu shart ko'rsatilmaydi. */
