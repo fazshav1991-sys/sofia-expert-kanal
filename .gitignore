@@ -7,4 +7,5 @@ __pycache__/
 # Ishchi fayllar — GitHub ga kerak emas
 .impeccable/
 rasm-asl/
-docs/
+
+# docs/ — bu SAYT. GitHub Pages shu papkadan chiqadi, shuning uchun yuklanadi.

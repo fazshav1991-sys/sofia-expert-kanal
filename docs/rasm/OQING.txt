@@ -1,0 +1,6 @@
+Saytdagi surat: sofia.jpg (1200x1200, kvadrat).
+
+Almashtirish uchun yangi suratni shu papkaga aynan 'sofia.jpg' nomi
+bilan qo'ying. Kvadrat va kamida 1000x1000 bo'lsin, yuz markazda tursin.
+
+Asl, kesilmagan nusxa loyihaning 'rasm-asl' papkasida saqlanadi.
