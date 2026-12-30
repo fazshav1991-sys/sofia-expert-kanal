@@ -813,3 +813,5 @@ healthy glowing skin portrait
 [2026-12-29 20:41:15] XATO: Claude API (400): 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWfXWf7D2S8rBPcDQEbk, path: /v1/messages, type: invalid_request_error)
 [2026-12-30 11:41:36] Tayyorlanmoqda: Eshakyem (krapivnitsa) | Bu holat nima va nega paydo bo'ladi - sababla
 [2026-12-30 11:41:37] XATO: Claude API (400): 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXrBgfqVha4V5oPqhcUV, path: /v1/messages, type: invalid_request_error)
+[2026-12-30 20:08:19] Tayyorlanmoqda: Eshakyem (krapivnitsa) | Bu holat nima va nega paydo bo'ladi - sababla
+[2026-12-30 20:08:19] XATO: Claude API (400): 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYWpojhaVHYad3Vb8uQ9, path: /v1/messages, type: invalid_request_error)
